@@ -11,9 +11,10 @@ export const COMPANY_INFO = {
   experienceYears: "30+",
   founder: "Mr. S. Ganesan (Ex-IAEC India Ltd., 25+ Yrs Prior Thermal Engineering Experience)",
   address: "Station Plaza, C-130, Bhandup Station Rd, Bhandup (W), Mumbai, Maharashtra 400078",
-  phone: "+91 22 2596 0000 / +91 98200 00000",
-  whatsapp: "+919820000000",
+  phone: "+91 98212 15697",
+  whatsapp: "+919821215697",
   email: "sales@ambaenterprises.com",
+  altEmail: "ambaent@gmail.com",
   certifications: ["ISO 9001:2015", "BVQI Certified", "DVGW Standards", "IBR 1950 Approved", "VDE Electrical Safety"],
   serviceHubs: ["Mumbai (HQ & Works)", "Tarapur MIDC", "Taloja MIDC", "Vapi GIDC", "Surat & Ahmedabad"],
   partners: [

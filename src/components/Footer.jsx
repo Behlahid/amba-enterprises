@@ -110,11 +110,15 @@ export default function Footer({ onOpenRfq }) {
               </div>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
                 <Phone size={16} color="var(--color-secondary)" />
-                <span>+91 22 2596 0000 / +91 98200 00000</span>
+                <span>+91 98212 15697</span>
               </div>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
                 <Mail size={16} color="var(--color-secondary)" />
                 <span>sales@ambaenterprises.com</span>
+              </div>
+              <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+                <Mail size={16} color="var(--color-secondary)" />
+                <span>Alt. Email: ambaent@gmail.com</span>
               </div>
               <button 
                 onClick={onOpenRfq} 

@@ -59,16 +59,16 @@ export default function Navbar({ onOpenRfq }) {
           {/* Top Right Direct Contact Hotlines */}
           <div style={{ display: 'flex', alignItems: 'center', gap: '1.25rem' }}>
             <a 
-              href="tel:+912225960000" 
+              href="tel:+919821215697"
               style={{ display: 'inline-flex', alignItems: 'center', gap: '0.375rem', color: '#E2E8F0', textDecoration: 'none' }}
               onMouseOver={(e) => e.currentTarget.style.color = 'var(--color-secondary)'}
               onMouseOut={(e) => e.currentTarget.style.color = '#E2E8F0'}
             >
               <Phone size={13} style={{ color: 'var(--color-secondary)' }} />
-              <span className="mono">+91 22 2596 0000</span>
+              <span className="mono">+91 98212 15697</span>
             </a>
             <a 
-              href="https://wa.me/919820000000?text=Hello%20Amba%20Enterprises,%20I%20would%20like%20to%20inquire%20about%20industrial%20boilers%20and%20burners." 
+              href="https://wa.me/919821215697?text=Hello%20Amba%20Enterprises,%20I%20would%20like%20to%20inquire%20about%20industrial%20boilers%20and%20burners."
               target="_blank" 
               rel="noopener noreferrer" 
               style={{ display: 'inline-flex', alignItems: 'center', gap: '0.375rem', color: '#25D366', fontWeight: 600, textDecoration: 'none' }}
