@@ -63,7 +63,7 @@ export default function ContactSection() {
                   <div>
                     <div style={{ fontWeight: 700, fontSize: '0.9375rem', color: 'var(--color-graphite)' }}>Direct Telephone Lines</div>
                     <div style={{ fontSize: '0.875rem', color: 'var(--color-slate)' }}>
-                      +91 22 2596 0000 / +91 98200 00000
+                      +91 98212 15697
                     </div>
                     <span style={{ fontSize: '0.75rem', color: 'var(--color-slate-light)' }}>Mon - Sat: 9:00 AM - 6:30 PM IST</span>
                   </div>
@@ -78,6 +78,9 @@ export default function ContactSection() {
                     <div style={{ fontSize: '0.875rem', color: 'var(--color-slate)' }}>
                       sales@ambaenterprises.com
                     </div>
+                    <div style={{ fontSize: '0.875rem', color: 'var(--color-slate)' }}>
+                      Alt. Email: ambaent@gmail.com
+                    </div>
                   </div>
                 </div>
 
@@ -88,7 +91,7 @@ export default function ContactSection() {
                   <div>
                     <div style={{ fontWeight: 700, fontSize: '0.9375rem', color: 'var(--color-graphite)' }}>Direct WhatsApp Dispatch</div>
                     <a 
-                      href="https://wa.me/919820000000" 
+                      href="https://wa.me/919821215697"
                       target="_blank" 
                       rel="noopener noreferrer" 
                       style={{ fontSize: '0.875rem', color: '#16A34A', fontWeight: 600 }}

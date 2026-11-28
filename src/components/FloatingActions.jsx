@@ -18,7 +18,7 @@ export default function FloatingActions({ onOpenRfq }) {
     }}>
       {/* WhatsApp Quick Dispatch */}
       <a 
-        href="https://wa.me/919820000000?text=Hello%20Amba%20Enterprises,%20I%20would%20like%20to%20discuss%20an%20industrial%20boiler/burner%20requirement."
+        href="https://wa.me/919821215697?text=Hello%20Amba%20Enterprises,%20I%20would%20like%20to%20discuss%20an%20industrial%20boiler/burner%20requirement."
         target="_blank"
         rel="noopener noreferrer"
         style={{

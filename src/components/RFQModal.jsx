@@ -220,11 +220,11 @@ export default function RFQModal({ isOpen, onClose, initialEquipment = '' }) {
             }}>
               <div style={{ fontSize: '0.8125rem', color: 'var(--color-slate)', marginBottom: '0.25rem' }}>Immediate Technical Urgent Query?</div>
               <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
-                <a href="tel:+912225960000" className="btn btn-outline btn-sm">
+                <a href="tel:+919821215697" className="btn btn-outline btn-sm">
                   <Phone size={14} /> Call Mumbai Office
                 </a>
                 <a 
-                  href={`https://wa.me/919820000000?text=Hi%20Amba%20Enterprises,%20I%20just%20submitted%20an%20RFQ%20for%20${encodeURIComponent(formData.equipment)}%20(${encodeURIComponent(formData.company)}).`} 
+                  href={`https://wa.me/919821215697?text=Hi%20Amba%20Enterprises,%20I%20just%20submitted%20an%20RFQ%20for%20${encodeURIComponent(formData.equipment)}%20(${encodeURIComponent(formData.company)}).`}
                   target="_blank" 
                   rel="noopener noreferrer" 
                   className="btn btn-sm"
